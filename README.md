@@ -2,6 +2,8 @@
 
 An Arabic RTL demo of a supply platform for interior fit-out work. The customer orders materials from a storefront, the system routes every line to the supplier that can actually cover it and pays the engineer the highest contracted commission, and the supplier and the customer never identify each other. On top of that the demo now carries customer accounts, a customer portal with invoices and a three-stage payment plan, and a separate admin area.
 
+The company, its suppliers and its six delivery areas are set in **Cairo, Egypt**: the areas are Cairo districts (Nasr City, Maadi, Heliopolis, Sheikh Zayed, Fifth Settlement, Mohandessin).
+
 Built as a portfolio demo. Every supplier, customer, price, phone number and agreement in it is fictional, there is no payment step, and no order leaves the page.
 
 Live demo: https://engadhamtamer.github.io/midad-fitout-routing/
