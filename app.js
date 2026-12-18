@@ -50,42 +50,42 @@ const PRODUCTS = [
 const SUPPLIERS = [
     {
         id: 'rowad', name: 'الرواد للتوريدات', warehouse: 'heliopolis',
-        phone: '201000000141', display: '+20 100 000 0141',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['nasr', 'heliopolis', 'tagamoa'], leadDays: 2,
         commission: { tiles: 22, paint: 95, sanitary: 180, doors: 300, marble: 45, gypsum: 16, lighting: 14 },
         stock: { t1: 420, t2: 150, t3: 200, p1: 40, p2: 18, p3: 0, s1: 18, s2: 9, d1: 6, d2: 4, m1: 0, m2: 0, g1: 320, g2: 400, l1: 0, l2: 30 },
     },
     {
         id: 'nile', name: 'النيل لمواد البناء', warehouse: 'maadi',
-        phone: '201000000142', display: '+20 101 000 0142',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['maadi', 'nasr', 'mohandessin'], leadDays: 3,
         commission: { tiles: 16, paint: 130, sanitary: 140, doors: 340, marble: 58, gypsum: 12, lighting: 16 },
         stock: { t1: 260, t2: 0, t3: 140, p1: 25, p2: 12, p3: 20, s1: 0, s2: 6, d1: 9, d2: 0, m1: 80, m2: 45, g1: 0, g2: 150, l1: 120, l2: 18 },
     },
     {
         id: 'safa', name: 'الصفا للدهانات والأدوات', warehouse: 'nasr',
-        phone: '201000000143', display: '+20 102 000 0143',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['nasr', 'zayed', 'tagamoa', 'mohandessin'], leadDays: 1,
         commission: { tiles: 12, paint: 150, sanitary: 160, doors: 220, marble: 40, gypsum: 14, lighting: 18 },
         stock: { t1: 0, t2: 90, t3: 60, p1: 80, p2: 30, p3: 45, s1: 22, s2: 0, d1: 0, d2: 0, m1: 0, m2: 0, g1: 90, g2: 120, l1: 200, l2: 24 },
     },
     {
         id: 'motaheda', name: 'المتحدة للتشطيبات', warehouse: 'tagamoa',
-        phone: '201000000144', display: '+20 106 000 0144',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['maadi', 'zayed', 'tagamoa', 'mohandessin'], leadDays: 4,
         commission: { tiles: 24, paint: 85, sanitary: 200, doors: 380, marble: 52, gypsum: 15, lighting: 11 },
         stock: { t1: 600, t2: 220, t3: 0, p1: 0, p2: 22, p3: 10, s1: 30, s2: 14, d1: 12, d2: 8, m1: 120, m2: 60, g1: 0, g2: 0, l1: 0, l2: 40 },
     },
     {
         id: 'ahram', name: 'الأهرام للرخام والجرانيت', warehouse: 'maadi',
-        phone: '201000000145', display: '+20 109 000 0145',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['maadi', 'nasr', 'zayed'], leadDays: 2,
         commission: { tiles: 18, paint: 60, sanitary: 110, doors: 200, marble: 75, gypsum: 10, lighting: 9 },
         stock: { t1: 180, t2: 0, t3: 90, p1: 0, p2: 0, p3: 0, s1: 0, s2: 0, d1: 0, d2: 0, m1: 240, m2: 150, g1: 0, g2: 0, l1: 0, l2: 0 },
     },
     {
         id: 'sharq', name: 'الشرق للأبواب والجبس', warehouse: 'nasr',
-        phone: '201000000146', display: '+20 111 000 0146',
+        phone: '', display: 'بدون رقم حقيقي',
         zones: ['heliopolis', 'tagamoa', 'nasr', 'mohandessin'], leadDays: 2,
         commission: { tiles: 10, paint: 70, sanitary: 100, doors: 400, gypsum: 20, marble: 30, lighting: 10 },
         stock: { t1: 0, t2: 40, t3: 0, p1: 15, p2: 0, p3: 6, s1: 0, s2: 0, d1: 15, d2: 10, m1: 0, m2: 0, g1: 380, g2: 500, l1: 60, l2: 0 },
@@ -113,9 +113,9 @@ const DB_KEY = 'midad.demo.v3';
 const ADMIN_LOGIN = { user: 'admin', password: 'midad2026', name: 'إدارة مَدَد' };
 
 const DEMO_CUSTOMERS = [
-    { id: 'c1', name: 'سارة عبد الرحمن', phone: '01001234567', password: 'demo1234', since: '2026-09' },
-    { id: 'c2', name: 'محمود السيد', phone: '01112223344', password: 'demo1234', since: '2026-10' },
-    { id: 'c3', name: 'نور حسن', phone: '01223334455', password: 'demo1234', since: '2026-11' },
+    { id: 'c1', name: 'سارة عبد الرحمن', phone: '000000001', password: 'demo1234', since: '2026-09' },
+    { id: 'c2', name: 'محمود السيد', phone: '000000002', password: 'demo1234', since: '2026-10' },
+    { id: 'c3', name: 'نور حسن', phone: '000000003', password: 'demo1234', since: '2026-11' },
 ];
 
 // Every order carries the same three-stage plan: a deposit when it is placed,
@@ -136,9 +136,9 @@ const STAGE_STATE = {
 
 // Fictional contact numbers for the demo. Every one of them is made up.
 const CONTACTS = {
-    company: { name: 'مَدَد للتوريدات', role: 'رقم الشركة', phone: '201000000140', display: '+20 100 000 0140' },
-    engineer: { name: 'م. طارق منصور', role: 'المهندس المسؤول', phone: '201220000148', display: '+20 122 000 0148' },
-    courier: { name: 'كريم فؤاد', role: 'مندوب شركة الشحن', phone: '201000000147', display: '+20 100 000 0147' },
+    company: { name: 'مَدَد للتوريدات', role: 'جهة الاتصال', phone: '', display: 'بدون رقم حقيقي' },
+    engineer: { name: 'م. طارق منصور', role: 'المهندس المسؤول', phone: '', display: 'بدون رقم حقيقي' },
+    courier: { name: 'كريم فؤاد', role: 'مندوب شركة الشحن', phone: '', display: 'بدون رقم حقيقي' },
 };
 
 const isoDaysAgo = (n) => {
@@ -238,10 +238,10 @@ function dayLabelFull(iso) {
 }
 
 const waLink = (phone, display, small) =>
-    '<a class="wa' + (small ? ' wa-sm' : '') + '" href="https://wa.me/' + phone + '" target="_blank" rel="noopener">' +
+    '<span class="wa' + (small ? ' wa-sm' : '') + '">' +
     '<svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.57.12-.17.25-.66.8-.81.96-.15.17-.3.19-.55.06-.25-.12-1.06-.39-2.02-1.25-.75-.67-1.25-1.49-1.4-1.74-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.57-1.37-.78-1.87-.2-.49-.41-.42-.57-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.02 2.61.12.17 1.75 2.79 4.25 3.81 2.5 1.02 2.5.68 2.95.64.45-.04 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>' +
     '<span class="wa-num" dir="ltr">' + display + '</span>' +
-    '<span class="wa-tag">وهمي</span></a>';
+    '<span class="wa-tag">وهمي</span></span>';
 
 // ---------------------------------------------------------------- routing
 
@@ -802,7 +802,7 @@ function authGo() {
     if (state.authMode === 'signup') {
         const name = (form.name || '').trim();
         if (name.length < 3) return authFail('اكتب اسمك بالكامل');
-        if (!/^01\d{9}$/.test(phone)) return authFail('رقم الموبايل لازم 11 رقم ويبدأ بـ 01');
+        if (!/^01\d{9}$/.test(phone) && !/^0{6}\d{3}$/.test(phone)) return authFail('رقم الموبايل لازم 11 رقم ويبدأ بـ 01، أو معرّف تجريبي من 000000001 لـ 000000008 وهو مش رقم تليفون');
         if (password.length < 4) return authFail('كلمة السر 4 حروف على الأقل');
         if (state.customers.some((c) => c.phone === phone)) return authFail('الرقم ده مسجل قبل كده، جرّب تدخل بيه');
         const customer = {
@@ -821,7 +821,7 @@ function authGo() {
         return;
     }
 
-    if (!/^01\d{9}$/.test(phone)) return authFail('رقم الموبايل لازم 11 رقم ويبدأ بـ 01');
+    if (!/^01\d{9}$/.test(phone) && !/^0{6}\d{3}$/.test(phone)) return authFail('رقم الموبايل لازم 11 رقم ويبدأ بـ 01، أو معرّف تجريبي من 000000001 لـ 000000008 وهو مش رقم تليفون');
     const customer = state.customers.find((c) => c.phone === phone && c.password === password);
     if (!customer) return authFail('الرقم أو كلمة السر غلط. جرّب حساب من اللي تحت.');
     state.session = customer.id;
