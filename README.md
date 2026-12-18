@@ -4,7 +4,7 @@ An Arabic RTL demo of a supply platform for interior fit-out work. The customer 
 
 Built as a portfolio demo. Every supplier, customer, price and agreement in it is fictional, there is no payment step, and no order leaves the page.
 
-Live demo: `https://midad.vercel.app` (placeholder, see the deployment section)
+Live demo: https://engadhamtamer.github.io/midad-fitout-routing/
 
 ## What it shows
 
@@ -59,4 +59,4 @@ python3 -m http.server 8000
 
 ## Deployment
 
-Static site. On Vercel: import this repository, framework preset "Other", no build command, output directory left empty.
+Static site, no build step. It is published with GitHub Pages from the `main` branch root, so the live link above serves this repository directly. The same repository also imports into Vercel as framework preset "Other" with no build command and an empty output directory.
